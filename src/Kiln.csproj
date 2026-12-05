@@ -16,7 +16,7 @@
     <PackageReference Include="Scriban" Version="7.5.0" />
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.12" />
     <PackageReference Include="Bedrock" Version="0.4.1" />
-    <PackageReference Include="Silo" Version="0.2.0" />
+    <PackageReference Include="Silo" Version="0.2.1" />
   </ItemGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="Kiln.Tests" />

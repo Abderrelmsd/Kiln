@@ -83,3 +83,16 @@ Section `Kiln`.
 ## Depends on
 
 Silo, Bedrock.
+
+## E-invoices (EN 16931)
+
+`Kiln.EInvoicing` writes an `EInvoice` (business terms, BT/BG numbers in the docs) as UBL 2.1 under Peppol BIS Billing 3.0,
+the EN 16931 CIUS most operators accept, and checks the core business rules that need no code lists.
+
+```csharp
+var problems = En16931.Validate(invoice);     // BR-02, BR-CO-15, BR-AE-10, ... (empty when it passes)
+byte[] xml = Ubl.Write(invoice);              // Invoice, or CreditNote for 381 and the other credit types
+string name = Ubl.FileName(invoice);          // invoice-2026-0042.xml
+```
+
+The operator's own validation (full Schematron with code lists) runs where the document is sent.
