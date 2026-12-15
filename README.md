@@ -108,3 +108,6 @@ byte[] xml = Sepa.Write(file);                // one account, one day, any numbe
 
 A file made again with the same id stays the same file, so a bank can refuse a second upload. IBAN check digits are the caller's
 (Weave's `Iban`). The bank's own checks run when the file is uploaded.
+
+`PaymentReference` makes and checks reference numbers (Estonian and Finnish, and ISO 11649 `RF`). Send a reference as structured only when
+`IsValid` says so: banks refuse a payment whose reference number fails its check.
