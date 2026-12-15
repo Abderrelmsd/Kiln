@@ -96,3 +96,15 @@ string name = Ubl.FileName(invoice);          // invoice-2026-0042.xml
 ```
 
 The operator's own validation (full Schematron with code lists) runs where the document is sent.
+
+## SEPA payment files (ISO 20022)
+
+`Kiln.Payments` writes credit transfers in euros as `pain.001.001.09`, the file business internet banks take.
+
+```csharp
+var problems = Sepa.Problems(file);           // what a bank would refuse, in words (empty when it can be written)
+byte[] xml = Sepa.Write(file);                // one account, one day, any number of payments
+```
+
+A file made again with the same id stays the same file, so a bank can refuse a second upload. IBAN check digits are the caller's
+(Weave's `Iban`). The bank's own checks run when the file is uploaded.
