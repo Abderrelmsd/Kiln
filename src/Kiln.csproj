@@ -4,6 +4,7 @@
     <PackageProjectUrl>https://github.com/Abderrelmsd/Kiln</PackageProjectUrl>
     <PackageId>Kiln</PackageId>
     <Description>Template + data rendering engine: HTML (Scriban), PDF (QuestPDF), XLSX (ClosedXML), CSV and images, with per-tenant versioned templates stored in Silo and referenced through Bedrock.</Description>
+    <PackageTags>dotnet;csharp;pdf;templates;e-invoicing;sepa;reporting</PackageTags>
     <RootNamespace>Kiln</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
