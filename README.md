@@ -7,7 +7,7 @@ Use it for invoices, receipts, reports, exports and any document your customers 
 ## Install
 
 ```bash
-dotnet add package abderrelmsd.Kiln
+dotnet add package Abderrelmsd.Kiln
 ```
 
 ## Quick start

@@ -2,7 +2,7 @@
   <PropertyGroup>
     <RepositoryUrl>https://github.com/Abderrelmsd/Kiln</RepositoryUrl>
     <PackageProjectUrl>https://github.com/Abderrelmsd/Kiln</PackageProjectUrl>
-    <PackageId>abderrelmsd.Kiln</PackageId>
+    <PackageId>Abderrelmsd.Kiln</PackageId>
     <Description>Template + data rendering engine: HTML (Scriban), PDF (QuestPDF), XLSX (ClosedXML), CSV and images, with per-tenant versioned templates stored in Silo and referenced through Bedrock.</Description>
     <PackageTags>dotnet;csharp;pdf;templates;e-invoicing;sepa;reporting</PackageTags>
     <RootNamespace>Kiln</RootNamespace>
@@ -16,8 +16,8 @@
     <PackageReference Include="ClosedXML" Version="0.105.1" />
     <PackageReference Include="Scriban" Version="7.5.0" />
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.12" />
-    <PackageReference Include="abderrelmsd.Bedrock" Version="0.4.1" />
-    <PackageReference Include="abderrelmsd.Silo" Version="0.2.1" />
+    <PackageReference Include="Abderrelmsd.Bedrock" Version="0.4.1" />
+    <PackageReference Include="Abderrelmsd.Silo" Version="0.2.1" />
   </ItemGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="Kiln.Tests" />
