@@ -111,3 +111,14 @@ A file made again with the same id stays the same file, so a bank can refuse a s
 
 `PaymentReference` makes and checks reference numbers (Estonian and Finnish, and ISO 11649 `RF`). Send a reference as structured only when
 `IsValid` says so: banks refuse a payment whose reference number fails its check.
+
+## XBRL instances
+
+```csharp
+var report = new XbrlReport(schemaRef, taxonomyNamespace, "tx", registerScheme, registryCode, "EUR",
+    start, end, priorStart, priorEnd, [new XbrlFact("Cash", XbrlPeriod.CurrentInstant, 1234.50m)]);
+var problems = Xbrl.Problems(report);   // what makes it unwritable, in words
+byte[] xml = Xbrl.Write(report);        // XBRL 2.1: schemaRef, one context per period used, one currency unit, the facts
+```
+
+Kiln writes the instance's shape; which concepts a register takes and their names come from its taxonomy and are the caller's data.
